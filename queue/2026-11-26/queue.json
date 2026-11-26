@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-26",
+  "queued_at": "2026-11-26T11:14:41.723Z",
+  "items": [
+    {
+      "n": "C1",
+      "type": "reel",
+      "video": "clip-free-brockman-nyt-01.mp4",
+      "image": "clip-free-brockman-nyt-01-cover.jpg",
+      "caption": "OpenAI says its models delivered a year of chip-design gains in 5 months.\n\nGreg Brockman on OpenAI’s work with AMD: a full generation of improvements from AI alone, on top of what the human engineers did.\n\nSource: The New York Times (DealBook Summit), Greg Brockman. Full video: youtube.com/watch?v=J5EA7QeBm8k\n\nSubscribe for daily AI founder clips\n\n#GregBrockman #OpenAI #AMD #AI #shorts",
+      "headline": "Greg Brockman: A Year of Chip Gains in 5 Months",
+      "tag": "FREE_CLIP",
+      "company": "free-openai-nyt-a",
+      "clip_id": "free-brockman-nyt-01",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Brockman: 5 months for a year of chip gains"
+    },
+    {
+      "n": "C2",
+      "type": "reel",
+      "video": "clip-free-brockman-nyt-02.mp4",
+      "image": "clip-free-brockman-nyt-02-cover.jpg",
+      "caption": "Her doctor had 5 minutes to read her chart. ChatGPT flagged the drug.\n\nGreg Brockman tells a friend’s story: about to get an IV injection, she checked with ChatGPT, which warned it could be fatal with her preexisting condition, and the doctor agreed.\n\nSource: The New York Times (DealBook Summit), Greg Brockman. Full video: youtube.com/watch?v=J5EA7QeBm8k\n\nSubscribe for daily AI founder clips\n\n#GregBrockman #OpenAI #ChatGPT #AI #shorts",
+      "headline": "Greg Brockman: Doctor Had 5 Minutes, ChatGPT Caught It",
+      "tag": "FREE_CLIP",
+      "company": "free-openai-nyt-b",
+      "clip_id": "free-brockman-nyt-02",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Brockman: doctor had 5 minutes, ChatGPT caught a deadly drug"
+    },
+    {
+      "n": "C3",
+      "type": "reel",
+      "video": "clip-free-brockman-nyt-03.mp4",
+      "image": "clip-free-brockman-nyt-03-cover.jpg",
+      "caption": "$1M of compute found 1,000 bugs in the Linux kernel, where about 20 are found a year.\n\nGreg Brockman says one researcher did it in a short time, and the same approach is coming for code optimization and other hard problems.\n\nSource: The New York Times (DealBook Summit), Greg Brockman. Full video: youtube.com/watch?v=J5EA7QeBm8k\n\nSubscribe for daily AI founder clips\n\n#GregBrockman #OpenAI #Linux #AI #shorts",
+      "headline": "Greg Brockman: $1M of Compute Found 1,000 Linux Bugs",
+      "tag": "FREE_CLIP",
+      "company": "free-openai-nyt-d",
+      "clip_id": "free-brockman-nyt-03",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Brockman: $1M of compute found 1,000 Linux bugs"
+    }
+  ]
+}
