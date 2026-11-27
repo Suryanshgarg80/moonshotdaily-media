@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-27",
+  "queued_at": "2026-11-27T16:23:12.192Z",
+  "items": [
+    {
+      "n": "C1",
+      "type": "reel",
+      "video": "clip-free-musk-tx-02.mp4",
+      "image": "clip-free-musk-tx-02-cover.jpg",
+      "caption": "Elon Musk says they are bringing on about half a gigawatt of AI compute every month.\n\nThat is roughly 220,000 Nvidia GB300s plus networking and cooling, and he says power at the power plant is the real limiting factor.\n\nSource: iConnections (TomorrowX Summit), Elon Musk. Full video: youtube.com/watch?v=DY8clym2-jQ\n\nSubscribe for daily AI founder clips\n\n#ElonMusk #xAI #Nvidia #AI #shorts",
+      "headline": "Elon Musk: Half a Gigawatt of AI Compute a Month",
+      "tag": "FREE_CLIP",
+      "company": "free-musk-tx-b",
+      "clip_id": "free-musk-tx-02",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Musk: half a gigawatt of AI compute a month"
+    },
+    {
+      "n": "C2",
+      "type": "reel",
+      "video": "clip-free-musk-tx-01.mp4",
+      "image": "clip-free-musk-tx-01-cover.jpg",
+      "caption": "Elon Musk says xAI is rewriting its entire AI training stack, mostly in C and some C++.\n\nHis reason: you cannot build world-class AI on mediocre freeware, so they are going close to the bare metal to get the most out of the hardware.\n\nSource: iConnections (TomorrowX Summit), Elon Musk. Full video: youtube.com/watch?v=DY8clym2-jQ\n\nSubscribe for daily AI founder clips\n\n#ElonMusk #xAI #Grok #AI #shorts",
+      "headline": "Elon Musk: xAI Is Rewriting Its Whole Stack in C",
+      "tag": "FREE_CLIP",
+      "company": "free-musk-tx-a",
+      "clip_id": "free-musk-tx-01",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Musk: xAI is rewriting its entire stack in C"
+    },
+    {
+      "n": "C3",
+      "type": "reel",
+      "video": "clip-free-hassabis-mos-03.mp4",
+      "image": "clip-free-hassabis-mos-03-cover.jpg",
+      "caption": "Demis Hassabis warns an AI \"oil spill\" will happen on the current trajectory.\n\nThe Google DeepMind CEO says AI agents should not be able to run for weeks without anyone noticing, and every lab has to get better fast.\n\nSource: Masters of Scale (Summit ’26), Demis Hassabis with Reid Hoffman. Full video: youtube.com/watch?v=x7Z_1miRWB8\n\nSubscribe for daily AI founder clips\n\n#DemisHassabis #DeepMind #Google #AI #shorts",
+      "headline": "Demis Hassabis: AI Is Headed for an Oil Spill",
+      "tag": "FREE_CLIP",
+      "company": "free-hassabis-mos-c",
+      "clip_id": "free-hassabis-mos-03",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Hassabis: on this path, an AI oil spill is coming"
+    }
+  ]
+}
