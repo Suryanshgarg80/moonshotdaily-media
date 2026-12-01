@@ -1,14 +1,14 @@
 {
   "date": "2026-12-01",
-  "queued_at": "2026-12-01T13:15:39.146Z",
+  "queued_at": "2026-12-01T13:47:38.643Z",
   "items": [
     {
       "n": "C1",
       "type": "reel",
       "video": "clip-free-musk-iso-01.mp4",
       "image": "clip-free-musk-iso-01-cover.jpg",
-      "caption": "Elon Musk: in the future, money becomes irrelevant.\nHe says currency will be measured in energy and mass, and an economy many orders of magnitude bigger than Earth's makes meeting human needs easy.\n\nSource: The Builders with Walter Isaacson, Elon Musk. Full video: youtube.com/watch?v=AQnwQHMnCrE\nSubscribe for daily AI founder clips\n\n#ElonMusk #AI #Economy #Future #Tech",
-      "headline": "Elon Musk: Money Will Become Irrelevant",
+      "caption": "Elon Musk: in the future, money becomes irrelevant.\nHe expects currency to be measured in power and mass, once the economy is many orders of magnitude bigger than Earth's.\n\nSource: The Builders with Walter Isaacson, Elon Musk. Full video: youtube.com/watch?v=AQnwQHMnCrE\nSubscribe for daily AI founder clips\n\n#ElonMusk #WalterIsaacson #AI #Future #Tech",
+      "headline": "Elon Musk: In the Future, Money Becomes Irrelevant",
       "tag": "FREE_CLIP",
       "company": "free-musk-iso-a",
       "clip_id": "free-musk-iso-01",
@@ -21,7 +21,7 @@
       "type": "reel",
       "video": "clip-free-musk-iso-02.mp4",
       "image": "clip-free-musk-iso-02-cover.jpg",
-      "caption": "Elon Musk: $10 billion of net worth doesn't make you 10 times happier.\nPast a point, he says, wealth isn't consumption, it's a resource allocation problem.\n\nSource: The Builders with Walter Isaacson, Elon Musk. Full video: youtube.com/watch?v=AQnwQHMnCrE\nSubscribe for daily AI founder clips\n\n#ElonMusk #Money #Wealth #Founder #Tech",
+      "caption": "Elon Musk: going from $1 billion to $10 billion doesn't make you 10 times happier.\nPast a point, he says, wealth stops being consumption and becomes a resource allocation problem.\n\nSource: The Builders with Walter Isaacson, Elon Musk. Full video: youtube.com/watch?v=AQnwQHMnCrE\nSubscribe for daily AI founder clips\n\n#ElonMusk #WalterIsaacson #Money #AI #Tech",
       "headline": "Elon Musk: $10 Billion Won't Make You 10x Happier",
       "tag": "FREE_CLIP",
       "company": "free-musk-iso-b",
@@ -35,7 +35,7 @@
       "type": "reel",
       "video": "clip-free-musk-iso-03.mp4",
       "image": "clip-free-musk-iso-03-cover.jpg",
-      "caption": "Elon Musk: call it Anthropic and there's a good chance it's misanthropic.\nOpenAI isn't open, Stability AI is unstable, Midjourney isn't mid: he says AI companies end up the opposite of their names.\n\nSource: The Builders with Walter Isaacson, Elon Musk. Full video: youtube.com/watch?v=AQnwQHMnCrE\nSubscribe for daily AI founder clips\n\n#ElonMusk #Anthropic #OpenAI #xAI #AI",
+      "caption": "Elon Musk: AI companies end up the opposite of their names.\nHe jokes that reality is an irony maximizer: Anthropic, OpenAI, Stability AI, Midjourney, and why xAI is safe.\n\nSource: The Builders with Walter Isaacson, Elon Musk. Full video: youtube.com/watch?v=AQnwQHMnCrE\nSubscribe for daily AI founder clips\n\n#ElonMusk #xAI #OpenAI #Anthropic #AI",
       "headline": "Elon Musk: AI Labs Become the Opposite of Their Names",
       "tag": "FREE_CLIP",
       "company": "free-musk-iso-c",
@@ -49,7 +49,7 @@
       "type": "reel",
       "video": "clip-free-musk-iso-04.mp4",
       "image": "clip-free-musk-iso-04-cover.jpg",
-      "caption": "Elon Musk: robots make intelligence exponentially more valuable.\nDolphins and whales are smart but can't manipulate objects; a robot that can shape atoms lets intelligence actually do things.\n\nSource: The Builders with Walter Isaacson, Elon Musk. Full video: youtube.com/watch?v=AQnwQHMnCrE\nSubscribe for daily AI founder clips\n\n#ElonMusk #Robots #Robotics #AI #Tech",
+      "caption": "Elon Musk: robots make intelligence exponentially more valuable.\nDolphins and whales are smart but can't manipulate objects; a robot that can shape atoms can actually do things.\n\nSource: The Builders with Walter Isaacson, Elon Musk. Full video: youtube.com/watch?v=AQnwQHMnCrE\nSubscribe for daily AI founder clips\n\n#ElonMusk #Robotics #Optimus #AI #Tech",
       "headline": "Elon Musk: Robots Make Intelligence Exponentially Valuable",
       "tag": "FREE_CLIP",
       "company": "free-musk-iso-d",
@@ -57,6 +57,20 @@
       "whop": null,
       "collaborators": [],
       "threads_text": "Elon Musk: robots make intelligence exponentially more valuable"
+    },
+    {
+      "n": "C5",
+      "type": "reel",
+      "video": "clip-free-altman-cp-01.mp4",
+      "image": "clip-free-altman-cp-01-cover.jpg",
+      "caption": "Sam Altman: kids can now make a full 3D video game in 10 minutes.\nHe says watching 8 to 10 year olds build with AI reminds him most of the early internet.\n\nSource: Cheeky Pint, Sam Altman with John Collison. Full video: youtube.com/watch?v=iMsUcCYNKqY\nSubscribe for daily AI founder clips\n\n#SamAltman #OpenAI #JohnCollison #AI #Tech",
+      "headline": "Sam Altman: Kids Build a 3D Video Game in 10 Minutes",
+      "tag": "FREE_CLIP",
+      "company": "free-altman-cp-a",
+      "clip_id": "free-altman-cp-01",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Sam Altman: kids make a full 3D video game in 10 minutes"
     }
   ]
 }
