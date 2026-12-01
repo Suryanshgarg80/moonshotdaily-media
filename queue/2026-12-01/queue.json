@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-01",
+  "queued_at": "2026-12-01T13:15:39.146Z",
+  "items": [
+    {
+      "n": "C1",
+      "type": "reel",
+      "video": "clip-free-musk-iso-01.mp4",
+      "image": "clip-free-musk-iso-01-cover.jpg",
+      "caption": "Elon Musk: in the future, money becomes irrelevant.\nHe says currency will be measured in energy and mass, and an economy many orders of magnitude bigger than Earth's makes meeting human needs easy.\n\nSource: The Builders with Walter Isaacson, Elon Musk. Full video: youtube.com/watch?v=AQnwQHMnCrE\nSubscribe for daily AI founder clips\n\n#ElonMusk #AI #Economy #Future #Tech",
+      "headline": "Elon Musk: Money Will Become Irrelevant",
+      "tag": "FREE_CLIP",
+      "company": "free-musk-iso-a",
+      "clip_id": "free-musk-iso-01",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Elon Musk: in the future, money becomes irrelevant"
+    },
+    {
+      "n": "C2",
+      "type": "reel",
+      "video": "clip-free-musk-iso-02.mp4",
+      "image": "clip-free-musk-iso-02-cover.jpg",
+      "caption": "Elon Musk: $10 billion of net worth doesn't make you 10 times happier.\nPast a point, he says, wealth isn't consumption, it's a resource allocation problem.\n\nSource: The Builders with Walter Isaacson, Elon Musk. Full video: youtube.com/watch?v=AQnwQHMnCrE\nSubscribe for daily AI founder clips\n\n#ElonMusk #Money #Wealth #Founder #Tech",
+      "headline": "Elon Musk: $10 Billion Won't Make You 10x Happier",
+      "tag": "FREE_CLIP",
+      "company": "free-musk-iso-b",
+      "clip_id": "free-musk-iso-02",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Elon Musk: $10 billion doesn’t make you 10 times happier"
+    },
+    {
+      "n": "C3",
+      "type": "reel",
+      "video": "clip-free-musk-iso-03.mp4",
+      "image": "clip-free-musk-iso-03-cover.jpg",
+      "caption": "Elon Musk: call it Anthropic and there's a good chance it's misanthropic.\nOpenAI isn't open, Stability AI is unstable, Midjourney isn't mid: he says AI companies end up the opposite of their names.\n\nSource: The Builders with Walter Isaacson, Elon Musk. Full video: youtube.com/watch?v=AQnwQHMnCrE\nSubscribe for daily AI founder clips\n\n#ElonMusk #Anthropic #OpenAI #xAI #AI",
+      "headline": "Elon Musk: AI Labs Become the Opposite of Their Names",
+      "tag": "FREE_CLIP",
+      "company": "free-musk-iso-c",
+      "clip_id": "free-musk-iso-03",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Elon Musk: AI companies become the opposite of their names"
+    },
+    {
+      "n": "C4",
+      "type": "reel",
+      "video": "clip-free-musk-iso-04.mp4",
+      "image": "clip-free-musk-iso-04-cover.jpg",
+      "caption": "Elon Musk: robots make intelligence exponentially more valuable.\nDolphins and whales are smart but can't manipulate objects; a robot that can shape atoms lets intelligence actually do things.\n\nSource: The Builders with Walter Isaacson, Elon Musk. Full video: youtube.com/watch?v=AQnwQHMnCrE\nSubscribe for daily AI founder clips\n\n#ElonMusk #Robots #Robotics #AI #Tech",
+      "headline": "Elon Musk: Robots Make Intelligence Exponentially Valuable",
+      "tag": "FREE_CLIP",
+      "company": "free-musk-iso-d",
+      "clip_id": "free-musk-iso-04",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Elon Musk: robots make intelligence exponentially more valuable"
+    }
+  ]
+}
