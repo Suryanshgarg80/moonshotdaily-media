@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-02",
+  "queued_at": "2026-12-02T08:46:52.524Z",
+  "items": [
+    {
+      "n": "C1",
+      "type": "reel",
+      "video": "clip-free-jensen-bb-01.mp4",
+      "image": "clip-free-jensen-bb-01-cover.jpg",
+      "caption": "Jensen Huang: it is rare for an AI startup to be funded on $10 million, and not unusual for one to need $10 billion.\nThe reason, he says, is the compute these companies need to deliver intelligence.\n\nSource: Bloomberg Originals, Jensen Huang (The Circuit with Emily Chang). Full video: youtube.com/watch?v=JW5s9Md4U2U\nSubscribe for daily AI founder clips\n\n#JensenHuang #Nvidia #AI #Startups #VentureCapital",
+      "headline": "Jensen Huang: Some AI Startups Need $10 Billion",
+      "tag": "FREE_CLIP",
+      "company": "free-jensen-bb-a",
+      "clip_id": "free-jensen-bb-01",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Jensen: AI startups now need $10 billion, not $10M"
+    },
+    {
+      "n": "C2",
+      "type": "reel",
+      "video": "clip-free-jensen-bb-02.mp4",
+      "image": "clip-free-jensen-bb-02-cover.jpg",
+      "caption": "Jensen Huang: Nvidia has invested close to $100 billion in the last five years, and owns less than 20% of any company it backs.\nHe says that money pulled in at least five times as much from other institutional investors.\n\nSource: Bloomberg Originals, Jensen Huang (The Circuit with Emily Chang). Full video: youtube.com/watch?v=JW5s9Md4U2U\nSubscribe for daily AI founder clips\n\n#JensenHuang #Nvidia #AI #Investing #Tech",
+      "headline": "Jensen Huang: Nvidia Invested Close to $100 Billion",
+      "tag": "FREE_CLIP",
+      "company": "free-jensen-bb-b",
+      "clip_id": "free-jensen-bb-02",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Jensen: Nvidia invested ~$100B, others added 5x"
+    },
+    {
+      "n": "C3",
+      "type": "reel",
+      "video": "clip-free-jensen-bb-03.mp4",
+      "image": "clip-free-jensen-bb-03-cover.jpg",
+      "caption": "Jensen Huang: if you gave him 36 hours a day, he would not sleep more, he would do more.\nHis argument for why smarter AI makes people more ambitious, not less busy.\n\nSource: Bloomberg Originals, Jensen Huang (The Circuit with Emily Chang). Full video: youtube.com/watch?v=JW5s9Md4U2U\nSubscribe for daily AI founder clips\n\n#JensenHuang #Nvidia #AI #Productivity #Tech",
+      "headline": "Jensen Huang: Give Me 36-Hour Days, I Won't Sleep More",
+      "tag": "FREE_CLIP",
+      "company": "free-jensen-bb-c",
+      "clip_id": "free-jensen-bb-03",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Jensen: 36-hour days? I wouldn't sleep more"
+    },
+    {
+      "n": "C4",
+      "type": "reel",
+      "video": "clip-free-musk-gc-01.mp4",
+      "image": "clip-free-musk-gc-01-cover.jpg",
+      "caption": "Elon Musk: Larry Page called him a speciesist for being pro-human, and that was the final straw.\nMusk says Google then had almost all the AI research talent, computers and money, so there had to be a counterweight.\n\nSource: Tablet Magazine, God Coded, Elon Musk. Full video: youtube.com/watch?v=-c2zvob2TN0\nSubscribe for daily AI founder clips\n\n#ElonMusk #LarryPage #OpenAI #Google #AI",
+      "headline": "Elon Musk: Larry Page Called Me a Speciesist",
+      "tag": "FREE_CLIP",
+      "company": "free-musk-gc-a",
+      "clip_id": "free-musk-gc-01",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Musk: Larry Page called me a speciesist"
+    },
+    {
+      "n": "C5",
+      "type": "reel",
+      "video": "clip-free-jensen-bb-04.mp4",
+      "image": "clip-free-jensen-bb-04-cover.jpg",
+      "caption": "Jensen Huang: something like $400 to $600 billion went into AI startups in the last six months.\nHe says AI is creating construction, electrician and plumbing jobs, not only tech jobs.\n\nSource: Bloomberg Originals, Jensen Huang (The Circuit with Emily Chang). Full video: youtube.com/watch?v=JW5s9Md4U2U\nSubscribe for daily AI founder clips\n\n#JensenHuang #Nvidia #AI #Jobs #Tech",
+      "headline": "Jensen Huang: $400-600B Into AI Is Creating Plumbing Jobs",
+      "tag": "FREE_CLIP",
+      "company": "free-jensen-bb-d",
+      "clip_id": "free-jensen-bb-04",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Jensen: $400-600B into AI is creating plumbing jobs"
+    }
+  ]
+}
