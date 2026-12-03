@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-03",
+  "queued_at": "2026-12-03T08:45:28.843Z",
+  "items": [
+    {
+      "n": "C1",
+      "type": "reel",
+      "video": "clip-free-musk-gc-03.mp4",
+      "image": "clip-free-musk-gc-03-cover.jpg",
+      "caption": "Elon Musk says humans matter as a backstop to a potentially brutal digital superintelligence.\nWe can not be sure how robust superintelligence will be, he says, but humans are robust to Earth itself.\n\nSource: Tablet Magazine, God Coded Episode 1, Elon Musk. Full video: youtube.com/watch?v=-c2zvob2TN0\n\nSubscribe for daily AI founder clips\n\n#ElonMusk #AI #Superintelligence #xAI #Tech",
+      "headline": "Elon Musk: Humans Are the Backstop Against Brutal AI",
+      "tag": "FREE_CLIP",
+      "company": "free-musk-gc-c",
+      "clip_id": "free-musk-gc-03",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Musk: humans are the backstop against brutal AI"
+    },
+    {
+      "n": "C2",
+      "type": "reel",
+      "video": "clip-free-altman-sem-04.mp4",
+      "image": "clip-free-altman-sem-04-cover.jpg",
+      "caption": "Sam Altman says \"you will live like a Labrador\" is a terrible sales pitch for AI.\nHanding control of the future to a nice AI that takes care of us is a world he does not want.\n\nSource: Semafor, Silicon Valley & The World, Sam Altman. Full video: youtube.com/watch?v=oi-E6xB4wSU\n\nSubscribe for daily AI founder clips\n\n#SamAltman #OpenAI #AI #AGI #Tech",
+      "headline": "Sam Altman: AI Must Not Turn Us Into Labradors",
+      "tag": "FREE_CLIP",
+      "company": "free-altman-sem-f",
+      "clip_id": "free-altman-sem-04",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Altman: AI must not turn us into Labradors"
+    },
+    {
+      "n": "C3",
+      "type": "reel",
+      "video": "clip-free-altman-sem-05.mp4",
+      "image": "clip-free-altman-sem-05-cover.jpg",
+      "caption": "Sam Altman: the biggest lock-in in tech is your iPhone camera roll and iMessages, 20 years of our lives.\nYou could theoretically export it, he says, but you are not going to.\n\nSource: Semafor, Silicon Valley & The World, Sam Altman. Full video: youtube.com/watch?v=oi-E6xB4wSU\n\nSubscribe for daily AI founder clips\n\n#SamAltman #OpenAI #Apple #AI #Tech",
+      "headline": "Sam Altman: Tech's Biggest Lock-In Is 20 Years of Photos",
+      "tag": "FREE_CLIP",
+      "company": "free-altman-sem-g",
+      "clip_id": "free-altman-sem-05",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Altman: the biggest tech lock-in is 20 years of your photos"
+    },
+    {
+      "n": "C4",
+      "type": "reel",
+      "video": "clip-free-altman-sem-06.mp4",
+      "image": "clip-free-altman-sem-06-cover.jpg",
+      "caption": "Sam Altman says OpenAI is not letting a model design its next version with no human oversight.\nAI already helps them build models faster, but he does not think they could safely push further toward recursive self-improvement right now.\n\nSource: Semafor, Silicon Valley & The World, Sam Altman. Full video: youtube.com/watch?v=oi-E6xB4wSU\n\nSubscribe for daily AI founder clips\n\n#SamAltman #OpenAI #AI #AISafety #Tech",
+      "headline": "Sam Altman: OpenAI Is Holding Back Self-Improving AI",
+      "tag": "FREE_CLIP",
+      "company": "free-altman-sem-h",
+      "clip_id": "free-altman-sem-06",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Altman: OpenAI is holding back self-improving AI"
+    },
+    {
+      "n": "C5",
+      "type": "reel",
+      "video": "clip-free-musk-gc-04.mp4",
+      "image": "clip-free-musk-gc-04-cover.jpg",
+      "caption": "Elon Musk: computers could output a trillion times more than a human.\nAveraged over 86,400 seconds a day, most people output less than one bit per second; computers can run at terabit levels.\n\nSource: Tablet Magazine, God Coded Episode 1, Elon Musk. Full video: youtube.com/watch?v=-c2zvob2TN0\n\nSubscribe for daily AI founder clips\n\n#ElonMusk #AI #Neuralink #xAI #Tech",
+      "headline": "Elon Musk: Computers Can Output a Trillion Times More",
+      "tag": "FREE_CLIP",
+      "company": "free-musk-gc-d",
+      "clip_id": "free-musk-gc-04",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Musk: computers can output a trillion times more than you"
+    }
+  ]
+}
