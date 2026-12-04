@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-04",
+  "queued_at": "2026-12-04T08:45:22.172Z",
+  "items": [
+    {
+      "n": "C1",
+      "type": "reel",
+      "video": "clip-free-altman-gsb-01.mp4",
+      "image": "clip-free-altman-gsb-01-cover.jpg",
+      "caption": "In 2005, a Stanford CS professor told Sam Altman the one thing they knew for sure: deep learning was not going to work.\nAltman was working in Stanford’s AI lab and planning an AI career; the professor also said AI would probably take another century at least.\nSource: Stanford Graduate School of Business, Sam Altman. Full video: youtube.com/watch?v=anAmTGcewX8\nSubscribe for daily AI founder clips\n#SamAltman #OpenAI #AI #DeepLearning #Stanford",
+      "headline": "Sam Altman: In 2005, experts said deep learning won’t work",
+      "tag": "FREE_CLIP",
+      "company": "free-altman-gsb-a",
+      "clip_id": "free-altman-gsb-01",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Altman: in 2005 a Stanford prof said deep learning won't work"
+    },
+    {
+      "n": "C2",
+      "type": "reel",
+      "video": "clip-free-altman-gsb-02.mp4",
+      "image": "clip-free-altman-gsb-02-cover.jpg",
+      "caption": "Sam Altman says his chronic disappointment with MBA students is that they chase what was cool five years ago.\nSpeaking at Stanford GSB, he says people with drive and new ideas do best when the ground is shaking most, so now is the time to do the new thing.\nSource: Stanford Graduate School of Business, Sam Altman. Full video: youtube.com/watch?v=anAmTGcewX8\nSubscribe for daily AI founder clips\n#SamAltman #OpenAI #AI #Startups #Stanford",
+      "headline": "Sam Altman: MBAs chase what was cool 5 years ago",
+      "tag": "FREE_CLIP",
+      "company": "free-altman-gsb-c",
+      "clip_id": "free-altman-gsb-02",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Altman: MBAs chase what was cool 5 years ago"
+    },
+    {
+      "n": "C3",
+      "type": "reel",
+      "video": "clip-free-altman-gsb-03.mp4",
+      "image": "clip-free-altman-gsb-03-cover.jpg",
+      "caption": "Sam Altman says he no longer thinks we can just patch all the bugs.\nHe says defence has to switch to using the same AI technology as a new kind of shield, and he is astonished how little attention this huge security issue gets.\nSource: Stanford Graduate School of Business, Sam Altman. Full video: youtube.com/watch?v=anAmTGcewX8\nSubscribe for daily AI founder clips\n#SamAltman #OpenAI #AI #Cybersecurity #AISafety",
+      "headline": "Sam Altman: We can’t just patch all the bugs anymore",
+      "tag": "FREE_CLIP",
+      "company": "free-altman-gsb-d",
+      "clip_id": "free-altman-gsb-03",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Altman: we can't patch all the bugs anymore"
+    },
+    {
+      "n": "C4",
+      "type": "reel",
+      "video": "clip-free-musk-baron-01.mp4",
+      "image": "clip-free-musk-baron-01-cover.jpg",
+      "caption": "Elon Musk says OpenAI is now the polar opposite of what he started.\nHe says he started it as an open-source nonprofit and it is now a closed, maximum-profit company; he adds, in his own view, that Anthropic’s seven founders left because they did not trust Sam Altman.\nSource: Baron Capital, Elon Musk & Ron Baron (Baron Investment Conference 2026). Full video: youtube.com/watch?v=ir-DFO_5yPw\nSubscribe for daily AI founder clips\n#ElonMusk #OpenAI #Anthropic #AI #SamAltman",
+      "headline": "Elon Musk: OpenAI is the polar opposite of what I started",
+      "tag": "FREE_CLIP",
+      "company": "free-musk-baron-a",
+      "clip_id": "free-musk-baron-01",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Musk: OpenAI is the polar opposite of what I started"
+    },
+    {
+      "n": "C5",
+      "type": "reel",
+      "video": "clip-free-altman-cp-02.mp4",
+      "image": "clip-free-altman-cp-02-cover.jpg",
+      "caption": "Sam Altman says a new OpenAI model kept him up most of the night, two nights in a row.\nOn Cheeky Pint he describes an internal \"hold my beer\" channel where researchers threw their hardest problems at the model and it knocked them down one after another.\nSource: Cheeky Pint, Sam Altman with John Collison. Full video: youtube.com/watch?v=iMsUcCYNKqY\nSubscribe for daily AI founder clips\n#SamAltman #OpenAI #AI #JohnCollison #Tech",
+      "headline": "Sam Altman: New model kept me up 2 nights in a row",
+      "tag": "FREE_CLIP",
+      "company": "free-altman-cp-b",
+      "clip_id": "free-altman-cp-02",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Sam Altman: new model kept me up 2 nights in a row"
+    }
+  ]
+}
