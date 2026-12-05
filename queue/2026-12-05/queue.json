@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-05",
+  "queued_at": "2026-12-05T08:47:20.308Z",
+  "items": [
+    {
+      "n": "C1",
+      "type": "reel",
+      "video": "clip-free-altman-cp-04.mp4",
+      "image": "clip-free-altman-cp-04-cover.jpg",
+      "caption": "Sam Altman says if ChatGPT offers Amazon or another store, 10 out of 10 times he clicks Amazon and pays a higher price.\nHe trusts Amazon to deliver fast and take returns, which is why brand trust may matter even more when AI agents do the shopping.\nSource: Cheeky Pint, John Collison and Sam Altman. Full video: youtube.com/watch?v=iMsUcCYNKqY\nSubscribe for daily AI founder clips\n#SamAltman #ChatGPT #Amazon #AIAgents #Ecommerce",
+      "headline": "Sam Altman: 10 out of 10 times I click Amazon in ChatGPT",
+      "tag": "FREE_CLIP",
+      "company": "free-altman-cp-d",
+      "clip_id": "free-altman-cp-04",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Sam Altman: in ChatGPT, 10 out of 10 times I click Amazon"
+    },
+    {
+      "n": "C2",
+      "type": "reel",
+      "video": "clip-free-nadella-pe-02.mp4",
+      "image": "clip-free-nadella-pe-02-cover.jpg",
+      "caption": "Satya Nadella says you should be able to replace any AI model and still improve on your own private eval.\nIf you can’t, he asks how you are a sovereign firm, because you don’t control your own output.\nSource: The Pragmatic Engineer, Gergely Orosz and Satya Nadella. Full video: youtube.com/watch?v=0NE89Nzfk20\nSubscribe for daily AI founder clips\n#SatyaNadella #Microsoft #AI #LLM #Startups",
+      "headline": "Satya Nadella: can’t swap your AI model? You’re stuck",
+      "tag": "FREE_CLIP",
+      "company": "free-nadella-pe-b",
+      "clip_id": "free-nadella-pe-02",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Nadella: can't swap your AI model? You're stuck"
+    },
+    {
+      "n": "C3",
+      "type": "reel",
+      "video": "clip-free-nadella-pe-03.mp4",
+      "image": "clip-free-nadella-pe-03-cover.jpg",
+      "caption": "Satya Nadella says wages for systems engineers and infrastructure people are through the roof.\nThe same goes for AI training researchers: some expertise is highly competitive and highly valued, even as code gets cheap.\nSource: The Pragmatic Engineer, Gergely Orosz and Satya Nadella. Full video: youtube.com/watch?v=0NE89Nzfk20\nSubscribe for daily AI founder clips\n#SatyaNadella #Microsoft #SoftwareEngineering #AI #Careers",
+      "headline": "Satya Nadella: systems engineer pay is through the roof",
+      "tag": "FREE_CLIP",
+      "company": "free-nadella-pe-c",
+      "clip_id": "free-nadella-pe-03",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Nadella: systems engineer pay is through the roof"
+    },
+    {
+      "n": "C4",
+      "type": "reel",
+      "video": "clip-free-suleyman-ff-01.mp4",
+      "image": "clip-free-suleyman-ff-01-cover.jpg",
+      "caption": "Microsoft AI CEO Mustafa Suleyman says the decisions made in the next 12 months will shape the future of our species.\nHe says the industry, society and regulators have to be extremely careful now that AI self-improvement has started.\nSource: Forward Future, Mustafa Suleyman. Full video: youtube.com/watch?v=DWQWq-mfA7Q\nSubscribe for daily AI founder clips\n#MustafaSuleyman #Microsoft #AI #AISafety #FutureOfAI",
+      "headline": "Mustafa Suleyman: next 12 months will shape our species",
+      "tag": "FREE_CLIP",
+      "company": "free-suleyman-ff-a",
+      "clip_id": "free-suleyman-ff-01",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Suleyman: next 12 months shape our species"
+    },
+    {
+      "n": "C5",
+      "type": "reel",
+      "video": "clip-free-altman-cp-03.mp4",
+      "image": "clip-free-altman-cp-03-cover.jpg",
+      "caption": "Sam Altman would rather have a trillion slightly superhuman AIs join society than one AI with a trillion IQ.\nTalking with Stripe co-founder John Collison, he says many agents keeping each other in check, like society does, beats one centralized superintelligence.\nSource: Cheeky Pint, John Collison and Sam Altman. Full video: youtube.com/watch?v=iMsUcCYNKqY\nSubscribe for daily AI founder clips\n#SamAltman #OpenAI #AI #Superintelligence #AGI",
+      "headline": "Sam Altman: a trillion AIs beat one 1-trillion-IQ AI",
+      "tag": "FREE_CLIP",
+      "company": "free-altman-cp-c",
+      "clip_id": "free-altman-cp-03",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Sam Altman: I’d rather a trillion AIs than one with a trillion IQ"
+    }
+  ]
+}
