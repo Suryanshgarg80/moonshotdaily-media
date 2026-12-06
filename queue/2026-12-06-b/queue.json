@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-06-b",
+  "queued_at": "2026-12-06T15:24:58.680Z",
+  "items": [
+    {
+      "n": "C1",
+      "type": "reel",
+      "video": "clip-free-musk-nyt-02.mp4",
+      "image": "clip-free-musk-nyt-02-cover.jpg",
+      "caption": "Elon Musk says no one he met at Anthropic set off his evil detector.\nHe adds the deals are short-term and either side can end them, and he would end those contracts if Anthropic did something really terrible for the world.\nSource: The New York Times DealBook Summit, Elon Musk. Full video: youtube.com/watch?v=zWeT91uH7LI\nSubscribe for daily AI founder clips\n#ElonMusk #Anthropic #SpaceX #AI #DealBook",
+      "headline": "Elon Musk: no one at Anthropic set off my evil detector",
+      "tag": "FREE_CLIP",
+      "company": "free-musk-nyt-b",
+      "clip_id": "free-musk-nyt-02",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Musk: no one at Anthropic set off my evil detector"
+    },
+    {
+      "n": "C2",
+      "type": "reel",
+      "video": "clip-free-musk-nyt-03.mp4",
+      "image": "clip-free-musk-nyt-03-cover.jpg",
+      "caption": "Elon Musk says Anthropic told him they would like an incremental 10 gigawatts of compute from SpaceX.\n\"So that's a big number.\" He adds the Anthropic team seem like good people and seem principled.\nSource: The New York Times DealBook Summit, Elon Musk. Full video: youtube.com/watch?v=zWeT91uH7LI\nSubscribe for daily AI founder clips\n#ElonMusk #Anthropic #SpaceX #AICompute #AI",
+      "headline": "Elon Musk: Anthropic wants 10 more gigawatts from SpaceX",
+      "tag": "FREE_CLIP",
+      "company": "free-musk-nyt-c",
+      "clip_id": "free-musk-nyt-03",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Musk: Anthropic wants 10 more gigawatts from SpaceX"
+    },
+    {
+      "n": "C3",
+      "type": "reel",
+      "video": "clip-free-jensen-gtcb-01.mp4",
+      "image": "clip-free-jensen-gtcb-01-cover.jpg",
+      "caption": "Jensen Huang says NVIDIA improved AI performance by 1 million times in the last 10 years.\nHe compares it with Moore's law, which would have given about a 100x improvement in the same 10 years.\nSource: NVIDIA GTC Berlin 2026 Keynote, Jensen Huang. Full video: youtube.com/watch?v=v-NGxyPjcrE\nSubscribe for daily AI founder clips\n#JensenHuang #NVIDIA #AI #MooresLaw #GTC",
+      "headline": "Jensen Huang: AI got 1 million times faster in 10 years",
+      "tag": "FREE_CLIP",
+      "company": "free-jensen-gtcb-a",
+      "clip_id": "free-jensen-gtcb-01",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Jensen: AI 1 million x faster in 10 years"
+    },
+    {
+      "n": "C4",
+      "type": "reel",
+      "video": "clip-free-wang-cleo-02.mp4",
+      "image": "clip-free-wang-cleo-02-cover.jpg",
+      "caption": "Alexandr Wang says a lot of people just ask their Muse: \"I want you to make me $10,000.\"\nHe says Muse should at least be able to build a plan for vague tasks like that, but you still have to do your part.\nSource: Cleo Abram, Alexandr Wang. Full video: youtube.com/watch?v=1LRvMRC_pfY\nSubscribe for daily AI founder clips\n#AlexandrWang #Meta #Muse #AI #AIAgents",
+      "headline": "Alexandr Wang: people ask Muse to make them $10,000",
+      "tag": "FREE_CLIP",
+      "company": "free-wang-cleo-b",
+      "clip_id": "free-wang-cleo-02",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Alexandr Wang: people ask Muse to make them $10,000"
+    },
+    {
+      "n": "C5",
+      "type": "reel",
+      "video": "clip-free-srinivas-tx-01.mp4",
+      "image": "clip-free-srinivas-tx-01-cover.jpg",
+      "caption": "Perplexity CEO Aravind Srinivas says Perplexity has no trillion dollars in compute commitments and gross margins of about 56%.\nHe says being capital efficient and model neutral is the differentiation.\nSource: iConnections, Aravind Srinivas. Full video: youtube.com/watch?v=9LLpcxC_-tw\nSubscribe for daily AI founder clips\n#AravindSrinivas #Perplexity #AI #Startups #AIStartups",
+      "headline": "Aravind Srinivas: no trillion-dollar bets, 56% margins",
+      "tag": "FREE_CLIP",
+      "company": "free-srinivas-tx-a",
+      "clip_id": "free-srinivas-tx-01",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Aravind Srinivas: no trillion-dollar compute bets, 56% margins"
+    }
+  ]
+}
