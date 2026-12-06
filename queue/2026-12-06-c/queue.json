@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-06-c",
+  "queued_at": "2026-12-06T15:41:47.938Z",
+  "items": [
+    {
+      "n": "C1",
+      "type": "reel",
+      "video": "clip-free-srinivas-tx-02.mp4",
+      "image": "clip-free-srinivas-tx-02-cover.jpg",
+      "caption": "Perplexity CEO Aravind Srinivas says autonomous businesses are definitely coming in the next five years.\nHe describes setting up an organization that finds users, figures out monetization and runs ads for your business idea for you.\nSource: iConnections, Aravind Srinivas. Full video: youtube.com/watch?v=9LLpcxC_-tw\nSubscribe for daily AI founder clips\n#AravindSrinivas #Perplexity #AIAgents #AI #Startups",
+      "headline": "Aravind Srinivas: autonomous businesses within 5 years",
+      "tag": "FREE_CLIP",
+      "company": "free-srinivas-tx-b",
+      "clip_id": "free-srinivas-tx-02",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Aravind Srinivas: autonomous businesses within 5 years"
+    },
+    {
+      "n": "C2",
+      "type": "reel",
+      "video": "clip-free-chesky-04.mp4",
+      "image": "clip-free-chesky-04-cover.jpg",
+      "caption": "Brian Chesky says getting very hands-on as a CEO meant a lot more work for about one to two years.\nOnce they turned the corner, everyone rowed the same direction and he no longer had to be in the meetings: \"the culture is what happens when you're not in the room.\"\nSource: Lenny's Podcast, Brian Chesky. Full video: youtube.com/watch?v=4ef0juAMqoE\nSubscribe for daily AI founder clips\n#BrianChesky #Airbnb #Leadership #Founders #Startups",
+      "headline": "Brian Chesky: going hands-on meant 1-2 years more work",
+      "tag": "FREE_CLIP",
+      "company": "free-chesky-d",
+      "clip_id": "free-chesky-04",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Brian Chesky: hands-on meant 1-2 years of extra work"
+    },
+    {
+      "n": "C3",
+      "type": "reel",
+      "video": "clip-free-collison-01.mp4",
+      "image": "clip-free-collison-01-cover.jpg",
+      "caption": "Patrick Collison says he and John decided to start Stripe in 2009, walking back from sushi after Startup School.\nHe still remembers what they said: \"we might as well, because it probably won't be that hard.\"\nSource: Y Combinator, Patrick Collison. Full video: youtube.com/watch?v=5d6y3poKwK4\nSubscribe for daily AI founder clips\n#PatrickCollison #Stripe #YCombinator #Founders #Startups",
+      "headline": "Patrick Collison: in 2009 we thought Stripe won't be hard",
+      "tag": "FREE_CLIP",
+      "company": "free-collison-a",
+      "clip_id": "free-collison-01",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "2009: Stripe founders thought it won’t be that hard"
+    },
+    {
+      "n": "C4",
+      "type": "reel",
+      "video": "clip-free-andreessen-01.mp4",
+      "image": "clip-free-andreessen-01-cover.jpg",
+      "caption": "Marc Andreessen says many companies are not adopting AI, while their employees are, and are not telling management.\nHe says AI is much easier for an individual to adopt than an institution, and some of those people will use it to start their own business.\nSource: a16z, Marc Andreessen. Full video: youtube.com/watch?v=-9XQMHhpypc\nSubscribe for daily AI founder clips\n#MarcAndreessen #a16z #AI #Startups #FutureOfWork",
+      "headline": "Marc Andreessen: your employees are secretly using AI",
+      "tag": "FREE_CLIP",
+      "company": "free-andreessen-a",
+      "clip_id": "free-andreessen-01",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Marc Andreessen: your employees are secretly using AI"
+    },
+    {
+      "n": "C5",
+      "type": "reel",
+      "video": "clip-free-andreessen-02.mp4",
+      "image": "clip-free-andreessen-02-cover.jpg",
+      "caption": "Marc Andreessen says AI products have \"product manager brain\": product managers designing products for product managers.\nHis examples: book me a restaurant to have dinner with my product manager friends, or a flight to a product management conference.\nSource: a16z, Marc Andreessen. Full video: youtube.com/watch?v=-9XQMHhpypc\nSubscribe for daily AI founder clips\n#MarcAndreessen #a16z #AI #ProductManagement #AIAgents",
+      "headline": "Marc Andreessen: AI has a product manager brain problem",
+      "tag": "FREE_CLIP",
+      "company": "free-andreessen-b",
+      "clip_id": "free-andreessen-02",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Marc Andreessen: AI has a product manager brain problem"
+    }
+  ]
+}
