@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-06",
+  "queued_at": "2026-12-06T10:41:30.424Z",
+  "items": [
+    {
+      "n": "C1",
+      "type": "reel",
+      "video": "clip-free-suleyman-ff-02.mp4",
+      "image": "clip-free-suleyman-ff-02-cover.jpg",
+      "caption": "Microsoft AI CEO Mustafa Suleyman says he sees absolutely zero evidence that AI is conscious.\nHe thinks it is likely there will not be consciousness in these systems even as they get more powerful, and says that is how it has to stay if we are to survive as a species this century.\nSource: Forward Future, Mustafa Suleyman. Full video: youtube.com/watch?v=DWQWq-mfA7Q\nSubscribe for daily AI founder clips\n#MustafaSuleyman #Microsoft #AI #AIConsciousness #AGI",
+      "headline": "Mustafa Suleyman: zero evidence AI is conscious",
+      "tag": "FREE_CLIP",
+      "company": "free-suleyman-ff-b",
+      "clip_id": "free-suleyman-ff-02",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Suleyman: zero evidence AI is conscious"
+    },
+    {
+      "n": "C2",
+      "type": "reel",
+      "video": "clip-free-hassabis-i2-01.mp4",
+      "image": "clip-free-hassabis-i2-01-cover.jpg",
+      "caption": "Demis Hassabis says a startup led by someone like Sam Altman could just YOLO it, while Google couldn’t.\nHe says putting out a bot that gives wrong information 20% of the time is doubly tricky for a company like Google.\nSource: Intelligence Squared, Demis Hassabis. Full video: youtube.com/watch?v=DWMZYqS79VA\nSubscribe for daily AI founder clips\n#DemisHassabis #DeepMind #Google #SamAltman #ChatGPT",
+      "headline": "Demis Hassabis: Sam Altman could YOLO it, Google couldn’t",
+      "tag": "FREE_CLIP",
+      "company": "free-hassabis-i2-a",
+      "clip_id": "free-hassabis-i2-01",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Hassabis: Sam could YOLO it, Google couldn't"
+    },
+    {
+      "n": "C3",
+      "type": "reel",
+      "video": "clip-free-hassabis-i2-03.mp4",
+      "image": "clip-free-hassabis-i2-03-cover.jpg",
+      "caption": "Demis Hassabis says that in the next 10 years we could have almost a second renaissance of scientific discovery.\nThe Google DeepMind CEO says there is almost no area of science AI can’t help with, if we do it right.\nSource: Intelligence Squared, Demis Hassabis. Full video: youtube.com/watch?v=DWMZYqS79VA\nSubscribe for daily AI founder clips\n#DemisHassabis #DeepMind #AI #Science #AGI",
+      "headline": "Demis Hassabis: a second renaissance in 10 years",
+      "tag": "FREE_CLIP",
+      "company": "free-hassabis-i2-b",
+      "clip_id": "free-hassabis-i2-03",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Hassabis: a second renaissance within 10 years"
+    },
+    {
+      "n": "C4",
+      "type": "reel",
+      "video": "clip-free-wang-cleo-01.mp4",
+      "image": "clip-free-wang-cleo-01-cover.jpg",
+      "caption": "Alexandr Wang says Meta tested its Muse AI agent on the DMV website.\nHe calls dealing with the DMV the most frustrating experience for any human, so Muse had to do well there.\nSource: Cleo Abram, Alexandr Wang. Full video: youtube.com/watch?v=1LRvMRC_pfY\nSubscribe for daily AI founder clips\n#AlexandrWang #Meta #Muse #AIAgents #AI",
+      "headline": "Alexandr Wang: Muse was tested on the DMV website",
+      "tag": "FREE_CLIP",
+      "company": "free-wang-cleo-a",
+      "clip_id": "free-wang-cleo-01",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Alexandr Wang: Muse was tested on the DMV website"
+    },
+    {
+      "n": "C5",
+      "type": "reel",
+      "video": "clip-free-musk-nyt-01.mp4",
+      "image": "clip-free-musk-nyt-01-cover.jpg",
+      "caption": "Elon Musk says humans speak at maybe 100 bits per second at peak, while computers do a trillion bits per second.\nHe says future bandwidth demand will be driven mainly by superintelligence and robots, not people.\nSource: The New York Times DealBook Summit, Elon Musk. Full video: youtube.com/watch?v=zWeT91uH7LI\nSubscribe for daily AI founder clips\n#ElonMusk #AI #Superintelligence #Robots #xAI",
+      "headline": "Elon Musk: humans 100 bits/s, computers a trillion",
+      "tag": "FREE_CLIP",
+      "company": "free-musk-nyt-a",
+      "clip_id": "free-musk-nyt-01",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Musk: humans 100 bits/s, computers a trillion"
+    }
+  ]
+}
