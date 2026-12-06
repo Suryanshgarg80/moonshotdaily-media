@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-06-d",
+  "queued_at": "2026-12-06T16:09:24.138Z",
+  "items": [
+    {
+      "n": "C1",
+      "type": "reel",
+      "video": "clip-free-altman-aws-01.mp4",
+      "image": "clip-free-altman-aws-01-cover.jpg",
+      "caption": "Sam Altman says OpenAI has been able to train agents about 10 times faster in some cases after moving workloads to AWS.\nHe says the tighter the loop from idea to trying it, the bigger the ideas researchers can get to work.\nSource: AWS re:Invent 2026, Sam Altman. Full video: youtube.com/watch?v=EvcQdDjC7-Y\nSubscribe for daily AI founder clips\n#SamAltman #OpenAI #AWS #AIAgents #AI",
+      "headline": "Sam Altman: we train agents about 10x faster",
+      "tag": "FREE_CLIP",
+      "company": "free-altman-aws-a",
+      "clip_id": "free-altman-aws-01",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Sam Altman: training agents about 10x faster"
+    },
+    {
+      "n": "C2",
+      "type": "reel",
+      "video": "clip-free-altman-aws-02.mp4",
+      "image": "clip-free-altman-aws-02-cover.jpg",
+      "caption": "Sam Altman says OpenAI's next class of models is going to be like the smartest thing we know about in the universe.\nHe says people with an idea that would have taken a whole team years will just do it.\nSource: AWS re:Invent 2026, Sam Altman. Full video: youtube.com/watch?v=EvcQdDjC7-Y\nSubscribe for daily AI founder clips\n#SamAltman #OpenAI #AGI #AI #ChatGPT",
+      "headline": "Sam Altman: next models are the smartest thing we know",
+      "tag": "FREE_CLIP",
+      "company": "free-altman-aws-b",
+      "clip_id": "free-altman-aws-02",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Sam Altman: next models, the smartest thing we know"
+    },
+    {
+      "n": "C3",
+      "type": "reel",
+      "video": "clip-free-altman-aws-03.mp4",
+      "image": "clip-free-altman-aws-03-cover.jpg",
+      "caption": "Sam Altman says he sees startups do in a weekend or an afternoon what would have felt like years of work a few years ago.\nHe says it feels like a new renaissance, with progress going super fast everywhere.\nSource: AWS re:Invent 2026, Sam Altman. Full video: youtube.com/watch?v=EvcQdDjC7-Y\nSubscribe for daily AI founder clips\n#SamAltman #OpenAI #Startups #AI #Founders",
+      "headline": "Sam Altman: startups do years of work in a weekend",
+      "tag": "FREE_CLIP",
+      "company": "free-altman-aws-b",
+      "clip_id": "free-altman-aws-03",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Sam Altman: startups do years of work in a weekend"
+    },
+    {
+      "n": "C4",
+      "type": "reel",
+      "video": "clip-free-andreessen-03.mp4",
+      "image": "clip-free-andreessen-03-cover.jpg",
+      "caption": "Marc Andreessen says schools banning AI are doing us a favor: if you're a kid, that just makes it cooler.\nHe says AI becomes the secret superpower kids have to figure out how to use, and they will have all kinds of ideas.\nSource: a16z, Marc Andreessen. Full video: youtube.com/watch?v=-9XQMHhpypc\nSubscribe for daily AI founder clips\n#MarcAndreessen #a16z #AI #Education #Kids",
+      "headline": "Marc Andreessen: schools banning AI just makes it cooler",
+      "tag": "FREE_CLIP",
+      "company": "free-andreessen-c",
+      "clip_id": "free-andreessen-03",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Marc Andreessen: schools banning AI just makes it cooler"
+    },
+    {
+      "n": "C5",
+      "type": "reel",
+      "video": "clip-free-andreessen-04.mp4",
+      "image": "clip-free-andreessen-04-cover.jpg",
+      "caption": "Marc Andreessen says that with today's AI at Netscape in 1994, he and Ben Horowitz would have built the whole internet.\nHe says entrepreneurs now come in with plans of a new level of depth, and they would have had crypto and streaming video much sooner.\nSource: a16z, Marc Andreessen. Full video: youtube.com/watch?v=-9XQMHhpypc\nSubscribe for daily AI founder clips\n#MarcAndreessen #BenHorowitz #a16z #Netscape #AI",
+      "headline": "Marc Andreessen: with AI we'd have built the whole internet",
+      "tag": "FREE_CLIP",
+      "company": "free-andreessen-d",
+      "clip_id": "free-andreessen-04",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Andreessen & Horowitz: with AI, we'd have built the whole internet"
+    }
+  ]
+}
