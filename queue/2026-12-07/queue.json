@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-07",
+  "queued_at": "2026-12-07T08:49:57.213Z",
+  "items": [
+    {
+      "n": "C1",
+      "type": "reel",
+      "video": "clip-free-altman-a16z-06.mp4",
+      "image": "clip-free-altman-a16z-06-cover.jpg",
+      "caption": "Sam Altman says a fleet of 10,000 AI agents can coordinate in a way 10,000 people never could.\nNo leader, no ego, no pride of authorship: the agents drop one idea for a more promising one and just work the problem.\nSource: a16z, Sam Altman on Why The Future is Getting Harder to Predict. Full video: youtube.com/watch?v=oXqDllZfe5g\nSubscribe for daily AI founder clips\n#SamAltman #OpenAI #AIAgents #AI #a16z",
+      "headline": "Sam Altman: 10,000 AI agents with no leader, no ego",
+      "tag": "FREE_CLIP",
+      "company": "free-altman-a16z-e",
+      "clip_id": "free-altman-a16z-06",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Altman: 10,000 AI agents, no leader, no ego"
+    },
+    {
+      "n": "C2",
+      "type": "reel",
+      "video": "clip-free-jensen-hibt-03.mp4",
+      "image": "clip-free-jensen-hibt-03-cover.jpg",
+      "caption": "Jensen Huang says he took half of Nvidia's money to buy one machine nobody else wanted.\nThe company was already running on fumes when he bought leftover equipment from a business that had gone under.\nSource: How I Built This, Jensen Huang: The Man Behind NVIDIA. Full video: youtube.com/watch?v=Y334D183ofE\nSubscribe for daily AI founder clips\n#JensenHuang #Nvidia #Founder #Startups #AI",
+      "headline": "Jensen Huang: I spent half our cash on one machine",
+      "tag": "FREE_CLIP",
+      "company": "free-jensen-hibt-c",
+      "clip_id": "free-jensen-hibt-03",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Jensen: I spent half our cash on one machine"
+    },
+    {
+      "n": "C3",
+      "type": "reel",
+      "video": "clip-free-jensen-hibt-02.mp4",
+      "image": "clip-free-jensen-hibt-02-cover.jpg",
+      "caption": "Jensen Huang asked Sega to turn its contract into an investment, and Sega said Nvidia had 30 competitors and would most likely go out of business.\nJensen admits he was not sure of his business plan either: his first job as CEO was to not go out of business.\nSource: How I Built This, Jensen Huang: The Man Behind NVIDIA. Full video: youtube.com/watch?v=Y334D183ofE\nSubscribe for daily AI founder clips\n#JensenHuang #Nvidia #Sega #Founder #Startups",
+      "headline": "Jensen Huang: Sega said we had 30 competitors",
+      "tag": "FREE_CLIP",
+      "company": "free-jensen-hibt-b",
+      "clip_id": "free-jensen-hibt-02",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Jensen: Sega said we had 30 competitors and would fail"
+    },
+    {
+      "n": "C4",
+      "type": "reel",
+      "video": "clip-free-altman-a16z-05.mp4",
+      "image": "clip-free-altman-a16z-05-cover.jpg",
+      "caption": "Sam Altman says he can no longer make a confident prediction about 2029.\nIn 2000 you could predict 2020, and in 2020 you could still predict 2025; Ben Horowitz jokes that 2029 is when we get data center capacity again.\nSource: a16z, Sam Altman on Why The Future is Getting Harder to Predict. Full video: youtube.com/watch?v=oXqDllZfe5g\nSubscribe for daily AI founder clips\n#SamAltman #OpenAI #AI #Future #a16z",
+      "headline": "Sam Altman: I can't predict 2029 anymore",
+      "tag": "FREE_CLIP",
+      "company": "free-altman-a16z-d",
+      "clip_id": "free-altman-a16z-05",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Altman: I can't predict 2029 anymore"
+    },
+    {
+      "n": "C5",
+      "type": "reel",
+      "video": "clip-free-altman-a16z-03.mp4",
+      "image": "clip-free-altman-a16z-03-cover.jpg",
+      "caption": "Sam Altman says AI is massively deflationary.\nHis picture: GDP may go down and may be a terrible metric, but society will feel way richer and quality of life will go up a lot.\nSource: a16z, Sam Altman on Why The Future is Getting Harder to Predict. Full video: youtube.com/watch?v=oXqDllZfe5g\nSubscribe for daily AI founder clips\n#SamAltman #OpenAI #AI #Economy #a16z",
+      "headline": "Sam Altman: AI is massively deflationary",
+      "tag": "FREE_CLIP",
+      "company": "free-altman-a16z-c",
+      "clip_id": "free-altman-a16z-03",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Altman: AI is massively deflationary"
+    }
+  ]
+}
