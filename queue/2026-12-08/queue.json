@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-08",
+  "queued_at": "2026-12-08T12:02:18.043Z",
+  "items": [
+    {
+      "n": "C1",
+      "type": "reel",
+      "video": "clip-free-altman-a16z-04.mp4",
+      "image": "clip-free-altman-a16z-04-cover.jpg",
+      "caption": "Sam Altman says the world does not want to watch AI influencers.\nPeople value a person's taste and judgment, so he doesn't think YouTubers will lose their jobs to AI versions of themselves.\nSource: a16z, Sam Altman on Why The Future is Getting Harder to Predict. Full video: youtube.com/watch?v=oXqDllZfe5g\nSubscribe for daily AI founder clips\n#SamAltman #OpenAI #AI #Creators #a16z",
+      "headline": "Sam Altman: nobody wants to watch AI influencers",
+      "tag": "FREE_CLIP",
+      "company": "free-altman-a16z-d",
+      "clip_id": "free-altman-a16z-04",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Altman: nobody wants to watch AI influencers"
+    },
+    {
+      "n": "C2",
+      "type": "reel",
+      "video": "clip-free-altman-a16z-08.mp4",
+      "image": "clip-free-altman-a16z-08-cover.jpg",
+      "caption": "Sam Altman says the one thing you need to succeed in AI is to not go crazy.\nHe laughed at the advice at first, but after watching more AI companies he thinks it matters more than it seems.\nSource: a16z, Sam Altman on Why The Future is Getting Harder to Predict. Full video: youtube.com/watch?v=oXqDllZfe5g\nSubscribe for daily AI founder clips\n#SamAltman #OpenAI #AI #Startups #a16z",
+      "headline": "Sam Altman: the one rule to win in AI? Don't go crazy",
+      "tag": "FREE_CLIP",
+      "company": "free-altman-a16z-g",
+      "clip_id": "free-altman-a16z-08",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Altman: the secret to winning in AI? Don't go crazy"
+    },
+    {
+      "n": "C3",
+      "type": "reel",
+      "video": "clip-free-altman-a16z-01.mp4",
+      "image": "clip-free-altman-a16z-01-cover.jpg",
+      "caption": "Sam Altman says his confidence that full recursive self-improvement goes fine for people is not super high.\nHe says we will need common limits on how fast and how far that is allowed to go, and that matters more to him than everybody getting the models first.\nSource: a16z, Sam Altman on Why The Future is Getting Harder to Predict. Full video: youtube.com/watch?v=oXqDllZfe5g\nSubscribe for daily AI founder clips\n#SamAltman #OpenAI #AISafety #AI #a16z",
+      "headline": "Sam Altman: I'm not confident full RSI goes fine",
+      "tag": "FREE_CLIP",
+      "company": "free-altman-a16z-a",
+      "clip_id": "free-altman-a16z-01",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Altman: push the RSI button? Not confident"
+    },
+    {
+      "n": "C4",
+      "type": "reel",
+      "video": "clip-free-jensen-hibt-01.mp4",
+      "image": "clip-free-jensen-hibt-01-cover.jpg",
+      "caption": "Asked if he would start Nvidia again, Jensen Huang says: absolutely not.\nHe says doing something great takes pain, suffering and endurance, and he spends his time looking forward and forgetting yesterday.\nSource: How I Built This, Jensen Huang: The Man Behind NVIDIA (April 2026). Full video: youtube.com/watch?v=Y334D183ofE\nSubscribe for daily AI founder clips\n#JensenHuang #Nvidia #Founder #Startups #AI",
+      "headline": "Jensen Huang: start Nvidia again? Absolutely not",
+      "tag": "FREE_CLIP",
+      "company": "free-jensen-hibt-a",
+      "clip_id": "free-jensen-hibt-01",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Jensen: build Nvidia again? Absolutely not"
+    },
+    {
+      "n": "C5",
+      "type": "reel",
+      "video": "clip-free-jensen-hibt-04.mp4",
+      "image": "clip-free-jensen-hibt-04-cover.jpg",
+      "caption": "Jensen Huang says the most important moment for a technology is when it becomes good enough.\nOnce you overserve the market you're ready for disruption, and he says Nvidia was the disruptor at every step.\nSource: How I Built This, Jensen Huang: The Man Behind NVIDIA (April 2026). Full video: youtube.com/watch?v=Y334D183ofE\nSubscribe for daily AI founder clips\n#JensenHuang #Nvidia #Disruption #Startups #AI",
+      "headline": "Jensen Huang: tech wins the moment it's good enough",
+      "tag": "FREE_CLIP",
+      "company": "free-jensen-hibt-d",
+      "clip_id": "free-jensen-hibt-04",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Jensen: tech wins the moment it's good enough"
+    }
+  ]
+}
