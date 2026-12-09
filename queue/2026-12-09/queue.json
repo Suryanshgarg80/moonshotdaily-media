@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-09",
+  "queued_at": "2026-12-09T08:44:21.713Z",
+  "items": [
+    {
+      "n": "C1",
+      "type": "reel",
+      "video": "clip-free-jensen-hibt-05.mp4",
+      "image": "clip-free-jensen-hibt-05-cover.jpg",
+      "caption": "Jensen Huang says slowing down AI is the opposite of what we should do.\nThe Nvidia CEO argues faster innovation is what made AI safer, more secure and more grounded in truth.\nSource: How I Built This with Guy Raz, Jensen Huang. Full video: youtube.com/watch?v=Y334D183ofE\nSubscribe for daily AI founder clips\n#JensenHuang #Nvidia #AI #AISafety #Shorts",
+      "headline": "Jensen Huang: Slowing Down AI Is Exactly Backwards",
+      "tag": "FREE_CLIP",
+      "company": "free-jensen-hibt-e",
+      "clip_id": "free-jensen-hibt-05",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Jensen: slowing down AI is exactly backwards"
+    },
+    {
+      "n": "C2",
+      "type": "reel",
+      "video": "clip-free-jensen-hibt-06.mp4",
+      "image": "clip-free-jensen-hibt-06-cover.jpg",
+      "caption": "Jensen Huang: AI now reads scans better than humans, and radiologist demand still went up.\nThe Nvidia CEO on why the number of scans grew exponentially once AI made them fast and accurate.\nSource: How I Built This with Guy Raz, Jensen Huang. Full video: youtube.com/watch?v=Y334D183ofE\nSubscribe for daily AI founder clips\n#JensenHuang #Nvidia #AI #Healthcare #Shorts",
+      "headline": "Jensen Huang: AI Beat Radiologists, Demand Went Up",
+      "tag": "FREE_CLIP",
+      "company": "free-jensen-hibt-f",
+      "clip_id": "free-jensen-hibt-06",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Jensen: AI beat radiologists, then demand went up"
+    },
+    {
+      "n": "C3",
+      "type": "reel",
+      "video": "clip-free-jensen-hibt-07.mp4",
+      "image": "clip-free-jensen-hibt-07-cover.jpg",
+      "caption": "Jensen Huang: things that take ten years will take one year.\nThe Nvidia CEO on employees working with thousands of AI assistants and how that changes what a company expects.\nSource: How I Built This with Guy Raz, Jensen Huang. Full video: youtube.com/watch?v=Y334D183ofE\nSubscribe for daily AI founder clips\n#JensenHuang #Nvidia #AI #Productivity #Shorts",
+      "headline": "Jensen Huang: 10-Year Projects Will Take 1 Year",
+      "tag": "FREE_CLIP",
+      "company": "free-jensen-hibt-g",
+      "clip_id": "free-jensen-hibt-07",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Jensen: 10-year projects will take 1 year"
+    },
+    {
+      "n": "C4",
+      "type": "reel",
+      "video": "clip-free-bezos-semafor-02.mp4",
+      "image": "clip-free-bezos-semafor-02-cover.jpg",
+      "caption": "Jeff Bezos: chip designs that take 10-20 people 6-9 months, done in 12 hours.\nBezos on what his AI company Prometheus is doing with analog chips and radios.\nSource: Semafor, Jeff Bezos. Full video: youtube.com/watch?v=KrVH-MKJviI\nSubscribe for daily AI founder clips\n#JeffBezos #Prometheus #AI #Chips #Shorts",
+      "headline": "Jeff Bezos: 9 Months of Chip Design in 12 Hours",
+      "tag": "FREE_CLIP",
+      "company": "free-bezos-semafor-b",
+      "clip_id": "free-bezos-semafor-02",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Bezos: 9 months of chip design in 12 hours"
+    },
+    {
+      "n": "C5",
+      "type": "reel",
+      "video": "clip-free-bezos-semafor-01.mp4",
+      "image": "clip-free-bezos-semafor-01-cover.jpg",
+      "caption": "Jeff Bezos: put Newton, Einstein and Maxwell in a room and they could not build a toaster oven.\nBezos on why understanding physics is not the same as knowing how to build things, at the Semafor summit.\nSource: Semafor, Jeff Bezos. Full video: youtube.com/watch?v=KrVH-MKJviI\nSubscribe for daily AI founder clips\n#JeffBezos #AI #Engineering #Prometheus #Shorts",
+      "headline": "Jeff Bezos: Einstein Couldn’t Build a Toaster Oven",
+      "tag": "FREE_CLIP",
+      "company": "free-bezos-semafor-a",
+      "clip_id": "free-bezos-semafor-01",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Bezos: Einstein couldn't build a toaster oven"
+    }
+  ]
+}
