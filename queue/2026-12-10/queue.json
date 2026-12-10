@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-10",
+  "queued_at": "2026-12-10T08:43:09.293Z",
+  "items": [
+    {
+      "n": "C1",
+      "type": "reel",
+      "video": "clip-free-bezos-semafor-03.mp4",
+      "image": "clip-free-bezos-semafor-03-cover.jpg",
+      "caption": "Jeff Bezos: all civilizational wealth comes from invention, from the plow to the steam engine.\nBezos made the case for invention while talking about his new AI venture with Semafor.\nSource: Semafor, Jeff Bezos. Full video: youtube.com/watch?v=KrVH-MKJviI\nSubscribe for daily AI founder clips\n#JeffBezos #AI #Invention #Tech #Shorts",
+      "headline": "Jeff Bezos: All Wealth Comes From Invention",
+      "tag": "FREE_CLIP",
+      "company": "free-bezos-semafor-c",
+      "clip_id": "free-bezos-semafor-03",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Bezos: all wealth comes from invention"
+    },
+    {
+      "n": "C2",
+      "type": "reel",
+      "video": "clip-free-bezos-semafor-04.mp4",
+      "image": "clip-free-bezos-semafor-04-cover.jpg",
+      "caption": "Jeff Bezos: if Jensen Huang did not come back, he would not hire an outsider to run Nvidia.\nBezos says outside CEOs in a complex company have a vanishingly small chance of succeeding.\nSource: Semafor, Jeff Bezos. Full video: youtube.com/watch?v=KrVH-MKJviI\nSubscribe for daily AI founder clips\n#JeffBezos #Nvidia #JensenHuang #AI #Shorts",
+      "headline": "Jeff Bezos: Nvidia Should Not Hire an Outside CEO",
+      "tag": "FREE_CLIP",
+      "company": "free-bezos-semafor-d",
+      "clip_id": "free-bezos-semafor-04",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Bezos: Nvidia should not hire an outside CEO"
+    },
+    {
+      "n": "C3",
+      "type": "reel",
+      "video": "clip-free-jassy-semafor-01.mp4",
+      "image": "clip-free-jassy-semafor-01-cover.jpg",
+      "caption": "Andy Jassy: Amazon AI revenue is growing about 440 times faster than AWS did.\nAWS hit a $57 million run rate in its first three years; AI revenue is over $25 billion in the same span.\nSource: Semafor, Andy Jassy. Full video: youtube.com/watch?v=AcFE-uESAy8\nSubscribe for daily AI founder clips\n#AndyJassy #Amazon #AWS #AI #Shorts",
+      "headline": "Andy Jassy: AI Is Growing 440x Faster Than AWS Did",
+      "tag": "FREE_CLIP",
+      "company": "free-jassy-semafor-a",
+      "clip_id": "free-jassy-semafor-01",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Jassy: AI is growing 440x faster than AWS did"
+    },
+    {
+      "n": "C4",
+      "type": "reel",
+      "video": "clip-free-jassy-semafor-02.mp4",
+      "image": "clip-free-jassy-semafor-02-cover.jpg",
+      "caption": "Andy Jassy: AWS can be an over $1 trillion revenue run rate business in the next five to ten years.\nAmazon used to think AWS topped out at a few hundred billion dollars a year.\nSource: Semafor, Andy Jassy. Full video: youtube.com/watch?v=AcFE-uESAy8\nSubscribe for daily AI founder clips\n#AndyJassy #Amazon #AWS #AI #Shorts",
+      "headline": "Andy Jassy: AWS Can Top $1 Trillion in 5-10 Years",
+      "tag": "FREE_CLIP",
+      "company": "free-jassy-semafor-b",
+      "clip_id": "free-jassy-semafor-02",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Jassy: AWS can top $1 trillion a year"
+    },
+    {
+      "n": "C5",
+      "type": "reel",
+      "video": "clip-free-jassy-semafor-03.mp4",
+      "image": "clip-free-jassy-semafor-03-cover.jpg",
+      "caption": "Andy Jassy: if the US stops building data centers and lets China set the norms, it would be a historic mistake.\nThe Amazon CEO on the AI infrastructure race between the US and China.\nSource: Semafor, Andy Jassy. Full video: youtube.com/watch?v=AcFE-uESAy8\nSubscribe for daily AI founder clips\n#AndyJassy #Amazon #AI #DataCenters #Shorts",
+      "headline": "Andy Jassy: Stopping Data Centers = Historic Mistake",
+      "tag": "FREE_CLIP",
+      "company": "free-jassy-semafor-c",
+      "clip_id": "free-jassy-semafor-03",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Jassy: stop building data centers? A historic mistake"
+    }
+  ]
+}
