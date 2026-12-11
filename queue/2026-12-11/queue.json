@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-11",
+  "queued_at": "2026-12-11T08:43:24.054Z",
+  "items": [
+    {
+      "n": "C1",
+      "type": "reel",
+      "video": "clip-free-amodei-time-01.mp4",
+      "image": "clip-free-amodei-time-01-cover.jpg",
+      "caption": "Dario Amodei: all seven Anthropic co-founders have agreed to give away 80% of their wealth.\nDario Amodei said this in his TIME 2026 Person of the Year interview. He was asked about the wealth AI is concentrating.\nSource: TIME, Dario Amodei. Full video: youtube.com/watch?v=owfR2IAV-dk\nSubscribe for daily AI founder clips\n#DarioAmodei #Anthropic #AI #Philanthropy #Shorts",
+      "headline": "Dario Amodei: Anthropic Founders Give Away 80%",
+      "tag": "FREE_CLIP",
+      "company": "free-amodei-time-a",
+      "clip_id": "free-amodei-time-01",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Dario: Anthropic founders give away 80% of their wealth"
+    },
+    {
+      "n": "C2",
+      "type": "reel",
+      "video": "clip-free-amodei-time-02.mp4",
+      "image": "clip-free-amodei-time-02-cover.jpg",
+      "caption": "Dario Amodei: Anthropic delayed its next generation of models by six weeks, an eternity in AI.\nDario Amodei said this in his TIME 2026 Person of the Year interview. He explains why Anthropic chose to give up that lead.\nSource: TIME, Dario Amodei. Full video: youtube.com/watch?v=owfR2IAV-dk\nSubscribe for daily AI founder clips\n#DarioAmodei #Anthropic #Claude #AISafety #Shorts",
+      "headline": "Dario Amodei: A 6-Week Delay Is an Eternity in AI",
+      "tag": "FREE_CLIP",
+      "company": "free-amodei-time-b",
+      "clip_id": "free-amodei-time-02",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Dario: a 6-week delay is an eternity in AI"
+    },
+    {
+      "n": "C3",
+      "type": "reel",
+      "video": "clip-free-amodei-time-03.mp4",
+      "image": "clip-free-amodei-time-03-cover.jpg",
+      "caption": "Dario Amodei: what he told Anthropic staff about being a public company: ignore that number.\nDario Amodei said this in his TIME 2026 Person of the Year interview. He says being public only changes your incentives if you watch the short-term number.\nSource: TIME, Dario Amodei. Full video: youtube.com/watch?v=owfR2IAV-dk\nSubscribe for daily AI founder clips\n#DarioAmodei #Anthropic #IPO #AI #Shorts",
+      "headline": "Dario Amodei: Ignore the Stock Price",
+      "tag": "FREE_CLIP",
+      "company": "free-amodei-time-c",
+      "clip_id": "free-amodei-time-03",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Dario to staff after the IPO: ignore the stock price"
+    },
+    {
+      "n": "C4",
+      "type": "reel",
+      "video": "clip-free-amodei-time-04.mp4",
+      "image": "clip-free-amodei-time-04-cover.jpg",
+      "caption": "Dario Amodei: Anthropic economics make sense even if it never released another model.\nDario Amodei said this in his TIME 2026 Person of the Year interview. He says it is because Anthropic plans conservatively.\nSource: TIME, Dario Amodei. Full video: youtube.com/watch?v=owfR2IAV-dk\nSubscribe for daily AI founder clips\n#DarioAmodei #Anthropic #AI #Business #Shorts",
+      "headline": "Dario Amodei: Fine Even With 0 New Models",
+      "tag": "FREE_CLIP",
+      "company": "free-amodei-time-d",
+      "clip_id": "free-amodei-time-04",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Dario: we'd be fine with zero new models"
+    },
+    {
+      "n": "C5",
+      "type": "reel",
+      "video": "clip-free-amodei-time-05.mp4",
+      "image": "clip-free-amodei-time-05-cover.jpg",
+      "caption": "Dario Amodei: some tech figures have thin skin; if you are a public figure, you are fair game.\nDario Amodei said this in his TIME 2026 Person of the Year interview. He says getting satirized just goes with the territory.\nSource: TIME, Dario Amodei. Full video: youtube.com/watch?v=owfR2IAV-dk\nSubscribe for daily AI founder clips\n#DarioAmodei #Anthropic #AI #Tech #Shorts",
+      "headline": "Dario Amodei: Tech Leaders Have Thin Skin",
+      "tag": "FREE_CLIP",
+      "company": "free-amodei-time-e",
+      "clip_id": "free-amodei-time-05",
+      "whop": null,
+      "collaborators": [],
+      "threads_text": "Dario: tech CEOs have thin skin"
+    }
+  ]
+}
